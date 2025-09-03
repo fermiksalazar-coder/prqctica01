@@ -1,0 +1,7 @@
+D:\miproyectogit\proyectogit\practica01\practica01\obj\Debug\practica01.csproj.AssemblyReference.cache
+D:\miproyectogit\proyectogit\practica01\practica01\obj\Debug\practica01.csproj.CoreCompileInputs.cache
+D:\miproyectogit\proyectogit\practica01\practica01\bin\Debug\practica01.exe.config
+D:\miproyectogit\proyectogit\practica01\practica01\bin\Debug\practica01.exe
+D:\miproyectogit\proyectogit\practica01\practica01\bin\Debug\practica01.pdb
+D:\miproyectogit\proyectogit\practica01\practica01\obj\Debug\practica01.exe
+D:\miproyectogit\proyectogit\practica01\practica01\obj\Debug\practica01.pdb
